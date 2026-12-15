@@ -1,7 +1,156 @@
+/*
+   MY COLOUR PALETTE: Midnight Lavender 2.0
+*/
+/* :root = the top of the page's family tree (the <html> element).
+   Variables saved here can be used ANYWHERE on the page. */
+:root {
+
+  /* nav bar, footer and headings */
+  --navy: #171B3D;
+  /* links and buttons (easy to read) */
+  --deep-purple: #60489B;
+  /* decoration only: borders, icons */
+  --soft-purple: #8B78C6;
+  /* backgrounds of some sections */
+  --lavender: #E9E2FA;
+  /* main page background */
+  --white: #FFFFFF;
+  /* very light grey-lavender for cards */
+  --light-bg: #F5F3FA;
+}
+
 body {
-  max-width:800px;
-  margin:0 auto;
-  padding:20px;
-  font-family:Arial, sans-serif;
+  color: var(--navy);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
   line-height: 1.6;
+}
+
+h2 {
+  color: var(--navy);
+  /* line under the heading: thickness, style, colour */
+  border-bottom: 3px solid var(--soft-purple);
+  /* space between the text and that line */
+  padding-bottom: 6px;
+}
+
+a {
+  color: var(--deep-purple);
+}
+
+header {
+  background-color: var(--navy);
+  color: var(--white);
+  /* space INSIDE the box, around the content */
+  padding: 24px;
+  /* rounded corners */
+  border-radius: 8px;
+}
+
+header p {
+  /* only <p> inside the header */
+  color: var(--lavender);
+}
+
+nav a {
+  /* only links inside <nav> */
+  color: var(--white);
+  text-decoration: none;
+  /* removes the underline */
+  margin-right: 16px;
+}
+
+nav a:hover {
+  /* when the mouse is over the link */
+  color: var(--lavender);
+  text-decoration: underline;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  /* 20px top and bottom, 24px left and right */
+  padding: 20px 24px;
+  /* space between sections */
+  margin: 24px 0;
+  border-radius: 8px;
+}
+
+/* alternating lavender sections */
+#education,
+#projects {
+  background-color: var(--lavender);
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  /* single lines between cells */
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid var(--soft-purple);
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+/* ===== FORM ===== */
+label {
+  /* puts each label on its own line */
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--soft-purple);
+  border-radius: 10px;
+  /* use the page's font, not the browser's */
+  font: inherit;
+  /* padding stays inside the 100% width */
+  box-sizing: border-box;
+}
+
+/* keyboard users can see which box they're in */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--soft-purple);
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 24px;
+  background-color: var(--deep-purple);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  /* hand icon on hover */
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--navy);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 16px;
+  border-radius: 8px;
 }
