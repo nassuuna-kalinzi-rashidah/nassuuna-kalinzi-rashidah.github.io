@@ -1,5 +1,4 @@
-/*
-   MY COLOUR PALETTE: Midnight Lavender 2.0
+/*==========MY COLOUR PALETTE: Midnight Lavender 2.0=========
 */
 /* :root = the top of the page's family tree (the <html> element).
    Variables saved here can be used ANYWHERE on the page. */
@@ -47,6 +46,16 @@ header {
   padding: 24px;
   /* rounded corners */
   border-radius: 8px;
+  /* ...keep your existing lines... */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand h1,
+.brand p {
+  margin: 0;
 }
 
 header p {
@@ -153,4 +162,47 @@ footer {
   text-align: center;
   padding: 16px;
   border-radius: 8px;
+  /* links inside the footer */
+}
+
+footer a {
+  /* deep purple is too dark on navy, so use lavender */
+  color: var(--lavender);
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+footer a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+footer p {
+  /* removes the big default gap between the two lines */
+  margin: 4px 0;
+}
+
+
+/* ===== PROJECT CARDS ===== */
+.cards {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  /* each card takes an equal share of the width */
+  flex: 1;
+  /* never narrower than this; wraps instead */
+  min-width: 220px;
+  background-color: var(--white);
+  border: 1px solid var(--soft-purple);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.card h3 {
+  /* removes the extra space above the title */
+  margin-top: 0;
+  color: var(--deep-purple);
 }
