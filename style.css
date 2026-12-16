@@ -231,3 +231,41 @@ footer p {
     padding: 20px 24px;
   }
 }
+
+/* ===== THEME BUTTON ===== */
+#theme-toggle {
+  /* cancels the 16px from the form button rule */
+  margin-top: 0;
+  background-color: transparent;
+  border: 1px solid var(--lavender);
+  padding: 6px 14px;
+  /* stops it stretching full width on phones */
+  align-self: flex-start;
+}
+
+#theme-toggle:hover {
+  background-color: var(--lavender);
+  color: var(--navy);
+}
+
+/* ===== DARK MODE (only works when body has class="dark") ===== */
+body.dark {
+  background-color: #12152E;
+  color: var(--lavender);
+}
+
+body.dark #education,
+body.dark #projects {
+  background-color: #1F2347;
+}
+
+body.dark .card {
+  background-color: #12152E;
+}
+
+body.dark main a,
+body.dark .card h3,
+body.dark main h2 {
+  /* lighter purple so it is readable on dark */
+  color: #B9A8F0;
+}
