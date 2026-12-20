@@ -11,3 +11,28 @@ toggle.addEventListener("click", function () {
     toggle.textContent = "Dark mode";
   }
 });
+
+const form = document.querySelector("form");
+const formMessage = document.querySelector("#form-message");
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  // NEW: .value = what the visitor typed; .trim() removes spaces at the start and end
+  const name = document.querySelector("#name").value.trim();
+  const email = document.querySelector("#email").value.trim();
+
+  if (name.length < 2) {
+    formMessage.textContent = "Please enter your name (at least 2 letters).";
+    formMessage.className = "error";
+  } else if (!email.includes("@")) {
+    formMessage.textContent = "Please enter a valid email address.";
+    formMessage.className = "error";
+  } else {
+    formMessage.textContent =
+      "Thank you, " + name + "! Your message is ready to send.";
+    formMessage.className = "success";
+    // NEW: empties all the boxes in the form
+    form.reset();
+  }
+});

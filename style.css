@@ -269,3 +269,23 @@ body.dark main h2 {
   /* lighter purple so it is readable on dark */
   color: #B9A8F0;
 }
+
+/* ===== FORM MESSAGES ===== */
+#form-message.error {
+  color: #B3261E;
+  font-weight: bold;
+}
+
+#form-message.success {
+  color: #2E7D32;
+  font-weight: bold;
+}
+
+/* lighter red and green so they are readable on the dark background */
+body.dark #form-message.error {
+  color: #FF8A80;
+}
+
+body.dark #form-message.success {
+  color: #81C784;
+}
