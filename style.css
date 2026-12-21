@@ -233,7 +233,8 @@ footer p {
 }
 
 /* ===== THEME BUTTON ===== */
-#theme-toggle {
+#theme-toggle,
+#menu-toggle {
   /* cancels the 16px from the form button rule */
   margin-top: 0;
   background-color: transparent;
@@ -243,7 +244,8 @@ footer p {
   align-self: flex-start;
 }
 
-#theme-toggle:hover {
+#theme-toggle:hover,
+#menu-toggle:hover {
   background-color: var(--lavender);
   color: var(--navy);
 }
@@ -288,4 +290,25 @@ body.dark #form-message.error {
 
 body.dark #form-message.success {
   color: #81C784;
+}
+
+/* ===== MOBILE MENU ===== */
+/* phone first: links hidden until the menu is opened */
+#main-nav {
+  display: none;
+}
+
+#main-nav.open {
+  display: flex;
+}
+
+/* wide screens: no button, links always showing */
+@media (min-width:600px) {
+  #menu-toggle {
+    display: none;
+  }
+
+  #main-nav {
+    display: flex;
+  }
 }

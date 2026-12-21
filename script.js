@@ -36,3 +36,20 @@ form.addEventListener("submit", function (event) {
     form.reset();
   }
 });
+
+const menuToggle = document.querySelector("#menu-toggle");
+const mainNav = document.querySelector("#main-nav");
+
+menuToggle.addEventListener("click", function () {
+  mainNav.classList.toggle("open");
+
+  const isOpen = mainNav.classList.contains("open");
+  // NEW: changes an attribute in the HTML
+  menuToggle.setAttribute("aria-expanded", isOpen);
+
+  if (isOpen) {
+    menuToggle.textContent = "\u2715 Close";
+  } else {
+    menuToggle.textContent = "\u2630 Menu";
+  }
+});
